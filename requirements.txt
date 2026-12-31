@@ -1,0 +1,5 @@
+genlayer-test==0.31.0rc1
+genvm-linter @ git+https://github.com/genlayerlabs/genvm-linter@75f024cc822a94be1f4b01ceb2dac77104d3e2e2
+genlayer-py==0.19.2
+pytest>=8.0.0
+eth-account>=0.13.0
